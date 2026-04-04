@@ -1,0 +1,15 @@
+{
+  "remote": {
+    "mode": "google-drive-dated-folders",
+    "root_id": "REPLACE_WITH_GOOGLE_DRIVE_FOLDER_ID",
+    "include_today_and_future_only": true
+  },
+  "local": {
+    "forscore_documents": "/Users/yourname/Library/Containers/com.mgsdevelopment.forscore/Data/Documents",
+    "forscore_database": "/Users/yourname/Library/Containers/com.mgsdevelopment.forscore/Data/Library/Preferences/library.4sl"
+  },
+  "state": {
+    "output_dir": "/Users/yourname/forscore-setlist-skill/output",
+    "tmp_dir": "/Users/yourname/forscore-setlist-skill/tmp"
+  }
+}

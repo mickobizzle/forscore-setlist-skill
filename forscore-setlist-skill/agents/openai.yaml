@@ -1,0 +1,5 @@
+interface:
+  display_name: "forScore Setlist Skill"
+  short_description: "Sync scores and build forScore setlists"
+  brand_color: "#57C7FF"
+  default_prompt: "Use $forscore-setlist-skill to sync scores, match local files, and build an importable forScore setlist."
